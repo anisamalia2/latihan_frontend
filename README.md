@@ -1,70 +1,135 @@
-# Getting Started with Create React App
+# Latihan Frontend: CRUD & Autentikasi dengan React.js
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Project ini merupakan latihan pembuatan **frontend** menggunakan **React.js** yang terhubung dengan **backend Node.js + Express.js**.  
+Aplikasi ini memiliki fitur:
 
-## Available Scripts
+- Register & Login (Autentikasi dengan JWT)
+- Halaman Dashboard (hanya bisa diakses jika sudah login)
+- CRUD Data Items (Tambah, Edit, Hapus, Tampilkan)
+- Proteksi Route (Private Route)
+- UI menggunakan **React-Bootstrap**
 
-In the project directory, you can run:
+---
 
-### `npm start`
+## 🚀 Teknologi yang Digunakan
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+| Bagian | Teknologi |
+|-------|-----------|
+| Frontend | React.js, React Router DOM, Axios, React-Bootstrap, Bootstrap |
+| Backend | Node.js, Express.js, PostgreSQL, JWT, bcryptjs |
+| Database | PostgreSQL |
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+---
 
-### `npm test`
+## 📂 Struktur Folder Utama
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+```
 
-### `npm run build`
+src/
+├── api/
+│   └── api.js
+├── components/
+│   ├── Navbar.js
+│   ├── PrivateRoute.js
+│   └── FormModal.js
+├── pages/
+│   ├── Login.js
+│   ├── Register.js
+│   ├── Dashboard.js
+│   └── NotFound.js
+├── App.js
+└── index.js
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+```
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+---
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## 🔗 Backend yang Digunakan
 
-### `npm run eject`
+Frontend ini terhubung dengan **backend pada repository berikut**:
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+```
+[https://github.com/anisamalia2/backend_user_items](https://github.com/anisamalia2/backend-user-items)
+```
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+> Backend tersebut merupakan **versi pengembangan dari repository sebelumnya (`user_management_api`)**,  
+> dengan penambahan:
+> - Tabel `items`
+> - Controller `itemController.js`
+> - Routing `/api/items`
+> - CRUD Items terkait user login
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+---
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## 🌐 Dokumentasi API (Postman Collection)
 
-## Learn More
+Dokumentasi API dapat diakses di sini:
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+```
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+[https://documenter.getpostman.com/view/49159863/2sB3Wqufcn](https://documenter.getpostman.com/view/49159863/2sB3Wqufcn)
+```
 
-### Code Splitting
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+## ⚙️ Cara Menjalankan Frontend
 
-### Analyzing the Bundle Size
+### 1. Clone Repository
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+```bash
+git clone https://github.com/anisamalia2/latihan_frontend.git
+cd latihan_frontend
+```
 
-### Making a Progressive Web App
+### 2. Install Dependencies
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+```bash
+npm install
+```
 
-### Advanced Configuration
+### 3. Jalankan Aplikasi
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+```bash
+npm start
+```
 
-### Deployment
+Aplikasi akan berjalan di:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+```
+http://localhost:3000
+```
 
-### `npm run build` fails to minify
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+## 🗝️ Pastikan Backend Berjalan Terlebih Dahulu
+
+Masuk ke folder backend:
+
+```bash
+cd backend_user_items
+npm install
+npm run dev
+```
+
+Backend berjalan di:
+
+```
+http://localhost:5000
+```
+
+---
+
+## ✨ Fitur yang Berhasil Diimplementasikan
+
+| Fitur                      | Status |
+| -------------------------- | ------ |
+| Register User              | ✅      |
+| Login + JWT                | ✅      |
+| Proteksi Halaman Dashboard | ✅      |
+| Tampilkan Data Items User  | ✅      |
+| Tambah Data                | ✅      |
+| Edit Data                  | ✅      |
+| Hapus Data                 | ✅      |
+| CRUD via Modal             | ✅      |
+
+---
