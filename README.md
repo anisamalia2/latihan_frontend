@@ -48,7 +48,6 @@ src/
 
 Frontend ini terhubung dengan **backend pada repository berikut**:
 
-```
 [https://github.com/anisamalia2/backend_user_items](https://github.com/anisamalia2/backend-user-items)
 ```
 
@@ -64,7 +63,6 @@ Frontend ini terhubung dengan **backend pada repository berikut**:
 ## 🌐 Dokumentasi API (Postman Collection)
 
 Dokumentasi API dapat diakses di sini:
-
 ```
 
 [https://documenter.getpostman.com/view/49159863/2sB3Wqufcn](https://documenter.getpostman.com/view/49159863/2sB3Wqufcn)
